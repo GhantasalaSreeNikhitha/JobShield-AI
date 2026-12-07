@@ -50,10 +50,11 @@ The project follows this workflow:
 Each optimization algorithm uses 40 model evaluations, with validation F1-score as the optimization objective.
 
 ## 📊 Experimental Results
-
-### Held-out Test Set Performance
-
 | Model | Accuracy | Precision | Recall | F1-score |
 |---|---:|---:|---:|---:|
 | Baseline Logistic Regression | 97.76% | 71.23% | 90.17% | 79.59% |
-| Linear SVM | 98.52% | 83.
+| Linear SVM | 98.52% | 83.71% | 86.13% | 84.90% |
+| Genetic Algorithm (GA) | 98.83% | 95.17% | 79.77% | 86.79% |
+| Particle Swarm Optimization (PSO) | 98.77% | 93.29% | 80.35% | 86.34% |
+| Simulated Annealing (SA) | 98.77% | 93.88% | 79.77% | 86.25% |
+| Bayesian Optimization (BO) | 98.77% | 93.29% | 80.35% | 86.34% |
