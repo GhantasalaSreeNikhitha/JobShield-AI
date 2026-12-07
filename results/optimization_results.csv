@@ -1,0 +1,7 @@
+Model,Accuracy,Precision,Recall,F1 Score
+Baseline Logistic Regression,97.76,71.23,90.17,79.59
+Linear SVM,98.52,83.71,86.13,84.9
+Genetic Algorithm,98.83,95.17,79.77,86.79
+Particle Swarm Optimization,98.77,93.29,80.35,86.34
+Simulated Annealing,98.77,93.88,79.77,86.25
+Bayesian Optimization,98.77,93.29,80.35,86.34

@@ -1,0 +1,7 @@
+Model,TN,FP,FN,TP
+Baseline Logistic Regression,3340,63,17,156
+Linear SVM,3374,29,24,149
+Genetic Algorithm,3396,7,35,138
+Particle Swarm Optimization,3393,10,34,139
+Simulated Annealing,3394,9,35,138
+Bayesian Optimization,3393,10,34,139

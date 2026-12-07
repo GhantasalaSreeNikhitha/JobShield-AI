@@ -1,0 +1,7 @@
+Model,Validation F1
+Baseline Logistic Regression,0.7443037974683544
+Linear SVM,0.7904191616766467
+Genetic Algorithm,0.8065573770491803
+Particle Swarm Optimization,0.8076923076923077
+Simulated Annealing,0.8051948051948052
+Bayesian Optimization,0.8076923076923077
