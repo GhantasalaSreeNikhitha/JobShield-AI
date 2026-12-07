@@ -58,3 +58,20 @@ Each optimization algorithm uses 40 model evaluations, with validation F1-score 
 | Particle Swarm Optimization (PSO) | 98.77% | 93.29% | 80.35% | 86.34% |
 | Simulated Annealing (SA) | 98.77% | 93.88% | 79.77% | 86.25% |
 | Bayesian Optimization (BO) | 98.77% | 93.29% | 80.35% | 86.34% |
+
+## 📊 Model Visualizations
+
+### 1. Model Performance Comparison
+![Model Performance](visualizations/model_performance_comparison.png)
+
+### 2. Confusion Matrix Heatmaps
+![Confusion Matrices](visualizations/confusion_matrix_heatmaps.png)
+
+### 3. Optimization Convergence
+![Convergence Graph](visualizations/convergence_graph.png)
+
+### 4. Precision–Recall Comparison
+![Precision Recall](visualizations/precision_recall_comparison.png)
+
+### 5. Validation F1 Comparison
+![Validation F1](visualizations/validation_f1_comparison.png)
